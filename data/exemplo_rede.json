@@ -1,0 +1,60 @@
+{
+  "descricao": "Rede de contatos de exemplo (COVID-19) com 20 pessoas e tres hubs: Joao (trabalho), Mariana (escola) e Tiago (festa). Clusters ligados por pontes, ideal para demonstrar propagacao e o efeito da vacinacao dos nos mais centrais.",
+  "vertices": [
+    {"id": 1,  "nome": "Ana",      "estado": "SUSCETIVEL"},
+    {"id": 2,  "nome": "Bruno",    "estado": "SUSCETIVEL"},
+    {"id": 3,  "nome": "Carla",    "estado": "SUSCETIVEL"},
+    {"id": 4,  "nome": "Diego",    "estado": "SUSCETIVEL"},
+    {"id": 5,  "nome": "Elena",    "estado": "SUSCETIVEL"},
+    {"id": 6,  "nome": "Felipe",   "estado": "SUSCETIVEL"},
+    {"id": 7,  "nome": "Gabriela", "estado": "SUSCETIVEL"},
+    {"id": 8,  "nome": "Hugo",     "estado": "SUSCETIVEL"},
+    {"id": 9,  "nome": "Isabela",  "estado": "SUSCETIVEL"},
+    {"id": 10, "nome": "Joao",     "estado": "SUSCETIVEL"},
+    {"id": 11, "nome": "Karina",   "estado": "SUSCETIVEL"},
+    {"id": 12, "nome": "Lucas",    "estado": "SUSCETIVEL"},
+    {"id": 13, "nome": "Mariana",  "estado": "SUSCETIVEL"},
+    {"id": 14, "nome": "Nuno",     "estado": "SUSCETIVEL"},
+    {"id": 15, "nome": "Olivia",   "estado": "SUSCETIVEL"},
+    {"id": 16, "nome": "Paulo",    "estado": "SUSCETIVEL"},
+    {"id": 17, "nome": "Quiteria", "estado": "SUSCETIVEL"},
+    {"id": 18, "nome": "Rafael",   "estado": "SUSCETIVEL"},
+    {"id": 19, "nome": "Sofia",    "estado": "SUSCETIVEL"},
+    {"id": 20, "nome": "Tiago",    "estado": "SUSCETIVEL"}
+  ],
+  "arestas": [
+    {"origem": 1,  "destino": 2,  "peso": 0.9},
+    {"origem": 1,  "destino": 3,  "peso": 0.9},
+    {"origem": 2,  "destino": 3,  "peso": 0.8},
+
+    {"origem": 10, "destino": 4,  "peso": 0.6},
+    {"origem": 10, "destino": 5,  "peso": 0.6},
+    {"origem": 10, "destino": 6,  "peso": 0.5},
+    {"origem": 10, "destino": 7,  "peso": 0.6},
+    {"origem": 10, "destino": 8,  "peso": 0.5},
+    {"origem": 4,  "destino": 5,  "peso": 0.3},
+    {"origem": 6,  "destino": 7,  "peso": 0.4},
+
+    {"origem": 13, "destino": 9,  "peso": 0.7},
+    {"origem": 13, "destino": 11, "peso": 0.7},
+    {"origem": 13, "destino": 12, "peso": 0.7},
+    {"origem": 13, "destino": 14, "peso": 0.6},
+    {"origem": 13, "destino": 15, "peso": 0.6},
+    {"origem": 9,  "destino": 11, "peso": 0.4},
+    {"origem": 12, "destino": 14, "peso": 0.3},
+
+    {"origem": 20, "destino": 16, "peso": 0.5},
+    {"origem": 20, "destino": 17, "peso": 0.5},
+    {"origem": 20, "destino": 18, "peso": 0.5},
+    {"origem": 20, "destino": 19, "peso": 0.5},
+    {"origem": 16, "destino": 17, "peso": 0.4},
+    {"origem": 18, "destino": 19, "peso": 0.4},
+
+    {"origem": 2,  "destino": 10, "peso": 0.4},
+    {"origem": 3,  "destino": 13, "peso": 0.4},
+    {"origem": 6,  "destino": 20, "peso": 0.4},
+    {"origem": 12, "destino": 20, "peso": 0.4},
+    {"origem": 1,  "destino": 20, "peso": 0.3},
+    {"origem": 8,  "destino": 18, "peso": 0.3}
+  ]
+}
